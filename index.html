@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade — Commander Pod</title>
+  <meta name="description" content="Política de Privacidade do aplicativo Commander Pod (com.commanderpod.app)." />
+  <style>
+    :root {
+      --bg: #f7f5f2;
+      --ink: #1a1a1a;
+      --muted: #5a5a5a;
+      --line: #d9d4cc;
+      --accent: #1f4d3a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+      color: var(--accent);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 2rem 0 0.75rem;
+      color: var(--accent);
+    }
+    p, li { margin: 0.55rem 0; }
+    ul { padding-left: 1.25rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.75rem 0 1rem;
+      font-size: 0.95rem;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 0.55rem 0.65rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #efeae3; }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade — Commander Pod</h1>
+    <p class="meta">Última atualização: 30 de julho de 2026 · App Android <code>com.commanderpod.app</code></p>
+
+    <p>
+      Este documento descreve como o aplicativo <strong>Commander Pod</strong> trata dados pessoais.
+    </p>
+
+    <h2>1. Quem somos</h2>
+    <p>
+      <strong>Commander Pod</strong> é um aplicativo Android companion da <strong>Commander Board</strong>,
+      life counter físico para partidas de Magic: The Gathering — formato Commander.
+    </p>
+    <p>
+      Controlador dos dados: <strong>Ricardo Martins</strong><br />
+      Contato: <a href="mailto:lawder@gmail.com">lawder@gmail.com</a>
+    </p>
+
+    <h2>2. Quais dados coletamos</h2>
+    <table>
+      <thead>
+        <tr><th>Dado</th><th>Por quê</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>E-mail e senha da conta</td><td>Autenticação (Supabase Auth)</td></tr>
+        <tr><td>Decks importados / metadados de deck</td><td>Funcionalidade do app</td></tr>
+        <tr><td>Dados de partida (participantes, comandantes, eventos, vencedor)</td><td>Histórico e estatísticas</td></tr>
+        <tr><td>Identificadores técnicos de sessão</td><td>Manter login e sincronizar com o backend</td></tr>
+      </tbody>
+    </table>
+    <p>
+      <strong>Bluetooth / localização:</strong> o app usa Bluetooth para conectar à Commander Board.
+      Em algumas versões do Android, a permissão de localização é exigida pelo sistema para escanear
+      dispositivos BLE. <strong>Não usamos GPS para rastrear sua localização</strong> nem vendemos
+      dados de localização.
+    </p>
+
+    <h2>3. Como usamos os dados</h2>
+    <ul>
+      <li>Criar e manter sua conta</li>
+      <li>Sincronizar partidas e histórico com o backend (Supabase)</li>
+      <li>Operar o fluxo de conexão BLE com a placa</li>
+      <li>Melhorar confiabilidade do produto (diagnóstico técnico, quando habilitado em builds de desenvolvimento)</li>
+    </ul>
+    <p>Não usamos os dados para publicidade direcionada no MVP.</p>
+
+    <h2>4. Compartilhamento</h2>
+    <ul>
+      <li><strong>Supabase</strong> (infraestrutura de autenticação e banco): processa conta e dados de partida sob nossas instruções.</li>
+      <li><strong>Google Play</strong> / dispositivo: conforme políticas da plataforma.</li>
+      <li>Não vendemos dados pessoais.</li>
+      <li>Podemos divulgar dados se exigido por lei ou ordem válida.</li>
+    </ul>
+
+    <h2>5. Retenção</h2>
+    <p>
+      Mantemos os dados enquanto a conta existir e forem necessários para o serviço.
+      Você pode solicitar exclusão da conta e dos dados associados pelo e-mail de contato acima.
+      Após exclusão, removemos ou anonimizamos os dados em prazo razoável, salvo obrigação legal de retenção.
+    </p>
+
+    <h2>6. Segurança</h2>
+    <p>
+      Usamos autenticação com senha, comunicação HTTPS com o backend e regras de acesso (RLS)
+      para que cada usuário acesse apenas seus próprios dados. Nenhum sistema é 100% seguro;
+      reporte incidentes pelo contato acima.
+    </p>
+
+    <h2>7. Crianças</h2>
+    <p>
+      O app não é dirigido a crianças menores de 13 anos. Não coletamos intencionalmente dados
+      de menores nessa faixa.
+    </p>
+
+    <h2>8. Seus direitos (Brasil — LGPD)</h2>
+    <p>
+      Conforme aplicável, você pode solicitar: acesso, correção, anonimização, portabilidade,
+      eliminação, informação sobre compartilhamentos e revogação de consentimento.
+      Contate <a href="mailto:lawder@gmail.com">lawder@gmail.com</a>.
+    </p>
+
+    <h2>9. Alterações</h2>
+    <p>
+      Podemos atualizar esta política. A data no topo será revisada; mudanças relevantes poderão
+      ser comunicadas in-app ou por e-mail.
+    </p>
+
+    <h2>10. Contato</h2>
+    <p>Dúvidas sobre privacidade: <a href="mailto:lawder@gmail.com">lawder@gmail.com</a></p>
+
+    <footer>
+      Commander Pod · documento público em
+      <a href="https://github.com/lawderzim/commanderpod-legal">github.com/lawderzim/commanderpod-legal</a>
+    </footer>
+  </main>
+</body>
+</html>
